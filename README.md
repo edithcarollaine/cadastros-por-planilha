@@ -1,3 +1,4 @@
+> Este projeto foi movido para [automacoes-python](https://github.com/edithcarollaine/automacoes-python).
 
 # Bot para cadastro de informações
 
